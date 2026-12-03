@@ -1,14 +1,14 @@
 Summary:	UNIX to DOS text file format converter
 Name:		unix2dos
 Version:	2.2
-Release:	12
+Release:	13
 License:	distributable
 Group:		Text tools 
 Source0:	http://ftp.topnz.ac.nz/FTP/Linux/%{name}-2.2.src.tar.bz2
 Patch0:		%{name}-mkstemp.patch
 Patch1:		%{name}-%{version}-segfault.patch
 Patch2:		%{name}-%{version}-manpage.patch
-URL:		https://www.mandriva.com
+URL:		https://mandriva.com/
 
 %description
 A utility that converts plain text files in UNIX format to DOS format.
