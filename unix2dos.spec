@@ -16,9 +16,9 @@ A utility that converts plain text files in UNIX format to DOS format.
 %prep
 
 %setup -q -c
-%patch0 -p1 -b .sec
-%patch1 -p1 -b .segf
-%patch2 -p1 -b .man
+%patch 0 -p1 -b .sec
+%patch 1 -p1 -b .segf
+%patch 2 -p1 -b .man
 perl -pi -e "s,^#endif.*,#endif,g;s,^#else.*,#else,g" *.[ch]
 
 %build
